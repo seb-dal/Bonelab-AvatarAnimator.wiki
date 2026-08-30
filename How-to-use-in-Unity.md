@@ -65,6 +65,9 @@ This is the most simple way to set transitions between multiple Animation. Doing
 For this one you can ether use multiple Inputs for each Out transitions or use `Random` or `Cyclic` to select one using only one Input.
 
 # After in the script
+<img width="436" height="362" alt="Back to the script" src="https://github.com/user-attachments/assets/c2663cd7-99b5-4e54-aa9b-74d41eb01212" />
+
+All the logs of the buttons are writen in the mini console below the buttons.
 1. Once you are done with the Animator Controller, push the `Populate Data` button.  
 This with trigger the collect data in the Controller and check if there is any mistake.  
 Each red messages indicate an error that must be corrected
