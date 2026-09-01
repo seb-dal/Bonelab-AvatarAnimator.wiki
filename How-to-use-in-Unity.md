@@ -82,7 +82,7 @@ Audio clip can also be played using Animation clip. To do that,
 <p align="center"><img width="418" height="393" alt="image" src="https://github.com/user-attachments/assets/c2b58c48-93ba-4d87-90c2-0354eaf919c0" /></p>
 
 3. Go into your Animation clip and add the property `Audio Sources.Enabled`
-4. at 0.00 Disable, 0.01 Enable, <Clip Duration> Disable
+4. at 0.00 Disable, 0.01 Enable, \<Clip Duration\> Disable
 <p align="center"><img width="694" height="328" alt="image" src="https://github.com/user-attachments/assets/282e7b0c-9d90-46fe-a5c2-f32edeb2bf3c" /></p>
 
 Note: If you want the audio to only be played once, you can ether uncheck `Loop Time` of the Animation clip or 
