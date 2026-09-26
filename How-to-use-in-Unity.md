@@ -1,14 +1,14 @@
 # Pre-requirement
 1. If not already done, create an `Animator Controller` and apply it on your Avatar Animator
 2. Add the script `Avatar Animator Data Container` on the same GameObject that the Animator
-<p align="center"><img width="436" height="362" alt="Script" src="https://github.com/user-attachments/assets/f5a40465-f4b5-4fa3-88d6-708e36cf45f0" /></p>
+<p align="center"><img width="458" height="601" alt="image" src="https://github.com/user-attachments/assets/7019d251-9601-4cd5-8f78-bee847b9ad05" /></p>
 
 # In the Animator Controller
 1. Create or rename the layer to start with `AvatarAnimator` 
 
     1. If you create it don't forget to set it's weight to 1
 
-    2. You can create multiple Layer as long as they start by `AvatarAnimator`
+    2. You can create multiple Layers as long as they start by `AvatarAnimator`
 
 2. Add your Animation clips and the transition between them (Read `How to make transitions` below)
 
@@ -22,12 +22,12 @@ Put this to animate using your inputs.
 \<Key\>:  
 `Keyboard.<KeyCodeName>` [KeyCodeNames](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/KeyCode.html)  
 `Controller.<ControllerInputs>` ( `A` `B` `X` `Y` `LeftGrip` `RightGrip` `LeftTrigger` `RightTrigger` `Menu` `SecondaryMenu` `LeftThumbStick` `RightThumbStick` `LeftTouchPad` `RightTouchPad`)  
-Exemple: Input=Keyboard.T;Controller.LeftThumbStick
+Exemple: `Input=Keyboard.T;Controller.LeftThumbStick`
 
  - As Int: `Random(max)`  
 Put this to select a random transition among multiple.  
-Change `max` to the number of transition from a state.  
-And for each transition set it to `Equals` and a coresponding number between 0 and Max.  
+Change `max` to the number of transitions from a state.  
+And for each transition set it to `Equals` and a coresponding number between 0 and Max-1.  
 
  - As Float: `Health`  
 Put this to Animate using the health of your avatar.  
@@ -65,14 +65,14 @@ This is the most simple way to set transitions between multiple Animation. Doing
 For this one you can ether use multiple Inputs for each Out transitions or use `Random` or `Cyclic` to select one using only one Input.
 
 # After in the script
-<p align="center"><img width="436" height="362" alt="Back to the script" src="https://github.com/user-attachments/assets/c2663cd7-99b5-4e54-aa9b-74d41eb01212" /></p>
+<p align="center"><img width="458" height="601" alt="image" src="https://github.com/user-attachments/assets/09ffe099-8ad0-4bb1-9a2b-58d6d20e47a3" /></p>
 
 All the logs of the buttons are writen in the mini console below the buttons.
 1. Once you are done with the Animator Controller, push the `Populate Data` button.  
 This with trigger the collect data in the Controller and check if there is any mistake.  
 Each red messages indicate an error that must be corrected
 2. You can use the `Test Data` button to look at the collected data
-3. Once your are done, use `Compact Data` to store the data of your Controller as a string in `Compacted Data` field.
+3. Once your are done, use `Serialize Data` to store the data of your Controller as a string in `Serialized Data` field.
 4. You can now pack the pallet like normal and in the game 
 
 # Add Audio
