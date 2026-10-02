@@ -6,13 +6,13 @@
 # In the Animator Controller
 1. Create or rename the layer to start with `AvatarAnimator` 
 
-    1. If you create it don't forget to set it's weight to 1
+    1. If you create it, don't forget to set it's weight to 1
 
     2. You can create multiple Layers as long as they start by `AvatarAnimator`
 
 2. Add your Animation clips and the transition between them (Read `How to make transitions` below)
 
-3. In the Parameters tabs, you can add different types of parameter that are handle by the mod.
+3. In the Parameters tabs, you can add different types of parameters that are handle by the mod.
 
  - As Tigger: `Input=...`  
 Put this to animate using your inputs.
@@ -20,9 +20,9 @@ Put this to animate using your inputs.
 `Input=<Type>:<Key1>(+<Key2>);<Type>:<Key>`  
 \<Type\>:  `Keyboard`, `Controller`  
 \<Key\>:  
-`Keyboard.<KeyCodeName>` [KeyCodeNames](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/KeyCode.html)  
-`Controller.<ControllerInputs>` ( `A` `B` `X` `Y` `LeftGrip` `RightGrip` `LeftTrigger` `RightTrigger` `Menu` `SecondaryMenu` `LeftThumbStick` `RightThumbStick` `LeftTouchPad` `RightTouchPad`)  
-Exemple: `Input=Keyboard.T;Controller.LeftThumbStick`
+`Keyboard:<KeyCodeName>` [KeyCodeNames](https://docs.unity3d.com/6000.5/Documentation/ScriptReference/KeyCode.html)  
+`Controller:<ControllerInputs>` ( `A` `B` `X` `Y` `LeftGrip` `RightGrip` `LeftTrigger` `RightTrigger` `Menu` `SecondaryMenu` `LeftThumbStick` `RightThumbStick` `LeftTouchPad` `RightTouchPad`)  
+Exemple: `Input=Keyboard.Y;Controller.LeftThumbStick`
 
  - As Int: `Random(max)`  
 Put this to select a random transition among multiple.  
@@ -47,11 +47,11 @@ Put this to wait for the clip to stop playing completly once before allowing the
 Once done, add in the transition the condition to change to the next state.  
 <p align="center"><img alt="Animator" src="https://github.com/user-attachments/assets/d4153614-b18a-45db-ac5b-5d989e71baf7" /></p>
 
-If a transition doesn't have a condition don't forget to chech `Has Exit Time` otherwise uncheck it.
+If a transition doesn't have a condition don't forget to chech `Has Exit Time` otherwise it will be stuck on this transition. And if it has condition(s) uncheck it.
 
-To Trigger a transition to another Animation, you have to validate all Conditions. If you want to have multiple Conditions but only a part are required to trigger the transition, simply add more transition between the same Animations.
+To Trigger a transition to another animation clip, you have to validate all Conditions. If you want to have multiple conditions but only a part are required to trigger the transition, simply add other(s) transition between the same animations with each part.
 
-It is possible to have an Animation without transitions IN/OUT. In that case, this animation can only be played using the BoneLib Menu Page `AvatarAnimator`
+It is possible to have an Animation without transitions IN/OUT. In that case, this animation can only be played and exit using the BoneLib Menu Page `AvatarAnimator`
 
 ## How to make transitions
 ### Cyclic
@@ -69,11 +69,11 @@ For this one you can ether use multiple Inputs for each Out transitions or use `
 
 All the logs of the buttons are writen in the mini console below the buttons.
 1. Once you are done with the Animator Controller, push the `Populate Data` button.  
-This with trigger the collect data in the Controller and check if there is any mistake.  
-Each red messages indicate an error that must be corrected
-2. You can use the `Test Data` button to look at the collected data
+This will trigger the collect of the Controller data and check if there is any mistake.  
+Each red messages indicate an error that must be corrected.
+2. You can use the `Test Data` button to look at the collected data.
 3. Once your are done, use `Serialize Data` to store the data of your Controller as a string in `Serialized Data` field.
-4. You can now pack the pallet like normal and in the game 
+4. You can now pack the pallet like normal.
 
 # Add Audio
 Audio clip can also be played using Animation clip. To do that, 
